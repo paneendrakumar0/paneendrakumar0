@@ -3,7 +3,7 @@ name: Waka Readme
 on:
   workflow_dispatch:
   schedule:
-    - cron: "17 * * * *"
+    - cron: "17 0,12 * * *"
 
 permissions:
   contents: write
@@ -16,15 +16,68 @@ jobs:
   update-readme:
     name: WakaReadme DevMetrics
     runs-on: ubuntu-latest
+    timeout-minutes: 15
     steps:
-      - uses: guilyx/waka-readme@master
+      - name: Check WakaTime authentication
+        env:
+          WAKATIME_TOKEN: ${{ secrets.WAKATIME_OAUTH_TOKEN || secrets.WAKATIME_API_KEY }}
+        run: |
+          python3 - <<'PY'
+          import json, os, sys, urllib.request, urllib.error
+          token = os.environ.get("WAKATIME_TOKEN", "")
+          if not token:
+              sys.exit("Set the WAKATIME_OAUTH_TOKEN Actions secret to your personal WakaTime OAuth token.")
+          request = urllib.request.Request(
+              "https://wakatime.com/api/v1/users/current/stats/last_7_days",
+              headers={"Authorization": "Bearer " + token})
+          try:
+              with urllib.request.urlopen(request, timeout=60) as response:
+                  if response.status not in (200, 202):
+                      sys.exit("WakaTime stats are unavailable. Retry later.")
+          except urllib.error.HTTPError as error:
+              if error.code in (401, 403):
+                  sys.exit("WakaTime rejected the credential. Set WAKATIME_OAUTH_TOKEN to a personal OAuth token with read_stats access.")
+              sys.exit("WakaTime returned HTTP " + str(error.code))
+          PY
+      - name: Check out WakaTime formatter
+        uses: actions/checkout@v4
         with:
-          WAKATIME_API_KEY: ${{ secrets.WAKATIME_API_KEY }}
-          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-          SECTION_NAME: "waka-simple"
-          COMMIT_MESSAGE: "Updated simple waka stats section"
-          BLOCKS: "⣀⣄⣤⣦⣶⣷⣿"
-          TIME_RANGE: all_time
-          SHOW_TIME: true
-          SHOW_MASKED_TIME: true
-          SHOW_TITLE: true
+          repository: guilyx/waka-readme
+          ref: 14e39cb0957df23b4a5a033c9402adbd1bad870d
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Install formatter dependencies
+        run: python -m pip install "requests>=2.28.1,<3" "PyGithub>=1.57,<2" "Faker>=15.3.2,<16"
+      - name: Use OAuth and profile owner commit identity
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          path = Path("main.py")
+          source = path.read_text()
+          replacements = {
+              "from github import GithubException, Github": "from github import GithubException, Github, InputGitAuthor",
+              "'Authorization': f'Basic {encoded_key}'": "'Authorization': f'Bearer {wk_i.waka_key}'",
+              "sha=readme_file.sha": 'sha=readme_file.sha, author=InputGitAuthor("paneendrakumar0", "paneendra100@gmail.com"), committer=InputGitAuthor("paneendrakumar0", "paneendra100@gmail.com")',
+          }
+          for original, replacement in replacements.items():
+              if source.count(original) != 1:
+                  raise SystemExit("Unexpected formatter source")
+              source = source.replace(original, replacement)
+          compile(source, "main.py", "exec")
+          path.write_text(source)
+          PY
+      - name: Update simple WakaTime stats
+        env:
+          INPUT_WAKATIME_API_KEY: ${{ secrets.WAKATIME_OAUTH_TOKEN || secrets.WAKATIME_API_KEY }}
+          INPUT_GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          INPUT_REPOSITORY: ${{ github.repository }}
+          INPUT_SECTION_NAME: "waka-simple"
+          INPUT_COMMIT_MESSAGE: "Updated simple waka stats section"
+          INPUT_BLOCKS: "⣀⣄⣤⣦⣶⣷⣿"
+          INPUT_TIME_RANGE: all_time
+          INPUT_SHOW_TIME: "true"
+          INPUT_SHOW_MASKED_TIME: "true"
+          INPUT_SHOW_TITLE: "true"
+        run: python main.py
