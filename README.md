@@ -129,6 +129,8 @@ I am an engineering student passionate about **IoT**, **Mechatronics**, **Roboti
 
 ### ⏳ Time Tracking & Dev Metrics
 
+> **WakaTime update:** Daily stats updates were interrupted by an API authentication error (HTTP 403). The metrics below reflect the last successful updates and may be out of date.
+
 <!--START_SECTION:waka-simple-->
 
 ```text
