@@ -20,7 +20,7 @@ jobs:
   update-readme:
     name: Update Readme with Metrics
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 90
     steps:
       - name: Check WakaTime authentication
         env:
@@ -44,7 +44,10 @@ jobs:
               sys.exit("WakaTime returned HTTP " + str(error.code))
           PY
       - uses: anmol098/waka-readme-stats@master
+        env:
+          PYTHONUNBUFFERED: "1"
         with:
+          DEBUG_LOGGING: "True"
           COMMIT_BY_ME: "True"
           COMMIT_MESSAGE: "Updated dev metrics"
           COMMIT_USERNAME: "paneendrakumar0"
