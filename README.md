@@ -122,7 +122,7 @@ I am an engineering student passionate about **IoT**, **Mechatronics**, **Roboti
 **:zap: Recent Activity:**
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#348](https://github.com/micro-ROS/rmw_microxrcedds/pull/348) in [micro-ROS/rmw_microxrcedds](https://github.com/micro-ROS/rmw_microxrcedds)
+1. 💪 Opened PR [#1](https://github.com/paneendrakumar0/robotdiff/pull/1) in [paneendrakumar0/robotdiff](https://github.com/paneendrakumar0/robotdiff)
 <!--END_SECTION:activity-->
 
 ---
