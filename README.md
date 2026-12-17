@@ -161,11 +161,11 @@ Other              15 hrs 27 mins  ⣿⣿⣿⣿⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀
 📅 **I'm Most Productive on Thursday** 
 
 ```text
-Monday                   358 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   07.93 % 
+Monday                   362 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   08.02 % 
 Tuesday                  246 commits         █░░░░░░░░░░░░░░░░░░░░░░░░   05.45 % 
 Wednesday                505 commits         ███░░░░░░░░░░░░░░░░░░░░░░   11.18 % 
-Thursday                 1666 commits        █████████░░░░░░░░░░░░░░░░   36.89 % 
-Friday                   341 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   07.55 % 
+Thursday                 1667 commits        █████████░░░░░░░░░░░░░░░░   36.91 % 
+Friday                   336 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   07.44 % 
 Saturday                 819 commits         █████░░░░░░░░░░░░░░░░░░░░   18.14 % 
 Sunday                   581 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.87 % 
 ```
@@ -177,26 +177,25 @@ Sunday                   581 commits         ███░░░░░░░░�
 🕑︎ Time Zone: Asia/Kolkata
 
 💬 Programming Languages: 
-Python                   6 hrs 42 mins       ███████████████░░░░░░░░░░   58.09 % 
-Other                    3 hrs 19 mins       ███████░░░░░░░░░░░░░░░░░░   28.88 % 
-JSON                     39 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.77 % 
-MATLAB                   32 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.65 % 
-Markdown                 13 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.02 % 
+Python                   6 hrs 30 mins       ████████████████░░░░░░░░░   64.50 % 
+Other                    2 hrs 47 mins       ███████░░░░░░░░░░░░░░░░░░   27.66 % 
+JSON                     39 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.60 % 
+Markdown                 6 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.11 % 
+JavaScript               0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.13 % 
 
 🔥 Editors: 
-Antigravity Desktop      6 hrs 50 mins       ███████████████░░░░░░░░░░   59.31 % 
-Codex Vscode             2 hrs 37 mins       ██████░░░░░░░░░░░░░░░░░░░   22.73 % 
-Antigravity IDE          2 hrs 4 mins        ████░░░░░░░░░░░░░░░░░░░░░   17.96 % 
+Antigravity Desktop      6 hrs 3 mins        ███████████████░░░░░░░░░░   60.06 % 
+Codex Vscode             2 hrs 37 mins       ██████░░░░░░░░░░░░░░░░░░░   26.00 % 
+Antigravity IDE          1 hr 24 mins        ███░░░░░░░░░░░░░░░░░░░░░░   13.94 % 
 
 🐱‍💻 Projects: 
-Minecraft                9 hrs 7 mins        ████████████████████░░░░░   78.98 % 
-ok                       51 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.46 % 
-PP_Manipulator           32 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.65 % 
-Unknown Project          30 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.38 % 
-protection               24 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.56 % 
+Minecraft                9 hrs 7 mins        ███████████████████████░░   90.36 % 
+ok                       51 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   08.53 % 
+follow-up-monitor        5 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.97 % 
+daily-brief              0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.14 % 
 
 💻 Operating System: 
-Windows                  11 hrs 32 mins      █████████████████████████   100.00 % 
+Windows                  10 hrs 5 mins       █████████████████████████   100.00 % 
 ```
 
 **I Mostly Code in C++** 
@@ -212,7 +211,7 @@ CMake                    1 repo              ░░░░░░░░░░░�
 
 
 
- Last Updated on 17/12/2026 14:46:39 UTC
+ Last Updated on 17/12/2026 23:24:58 UTC
 <!--END_SECTION:waka-->
 
 ### 📦 Live Repository Footprint
