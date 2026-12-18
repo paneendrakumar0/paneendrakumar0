@@ -217,14 +217,14 @@ CMake                    1 repo              ░░░░░░░░░░░�
 ### 📦 Live Repository Footprint
 
 <!--START_SECTION:repository-footprint-->
-![Public Repository Storage](https://img.shields.io/badge/Public%20Repo%20Storage-10%2C752.1%20MB-2196F3?style=flat)
-![Source Lines](https://img.shields.io/badge/Source%20Lines-142%2C868-2196F3?style=flat)
+![Public Repository Storage](https://img.shields.io/badge/Public%20Repo%20Storage-10%2C750.5%20MB-2196F3?style=flat)
+![Source Lines](https://img.shields.io/badge/Source%20Lines-159%2C341-2196F3?style=flat)
 
-> 📦 **10,752.1 MB** across 82 public repositories
+> 📦 **10,750.5 MB** across 82 public repositories
 >
-> 🧮 **142,868 source lines** across 33 owned, non-fork repositories
+> 🧮 **159,341 source lines** across 33 owned, non-fork repositories
 >
-> 📄 **815 tracked source files** scanned
+> 📄 **841 tracked source files** scanned
 <!--END_SECTION:repository-footprint-->
 
 ---
