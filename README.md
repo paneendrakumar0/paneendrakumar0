@@ -122,7 +122,7 @@ I am an engineering student passionate about **IoT**, **Mechatronics**, **Roboti
 **:zap: Recent Activity:**
 
 <!--START_SECTION:activity-->
-1. 💪 Opened PR [#1](https://github.com/paneendrakumar0/robotdiff/pull/1) in [paneendrakumar0/robotdiff](https://github.com/paneendrakumar0/robotdiff)
+1. 🎉 Merged PR [#818](https://github.com/petercorke/robotics-toolbox-python/pull/818) in [petercorke/robotics-toolbox-python](https://github.com/petercorke/robotics-toolbox-python)
 <!--END_SECTION:activity-->
 
 ---
