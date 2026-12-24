@@ -122,7 +122,7 @@ I am an engineering student passionate about **IoT**, **Mechatronics**, **Roboti
 **:zap: Recent Activity:**
 
 <!--START_SECTION:activity-->
-1. 🗣 Commented on [#2707](https://github.com/ros-controls/ros2_controllers/pull/2707#issuecomment-7998763842) in [ros-controls/ros2_controllers](https://github.com/ros-controls/ros2_controllers)
+1. 🎉 Merged PR [#122](https://github.com/ros-perception/laser_geometry/pull/122) in [ros-perception/laser_geometry](https://github.com/ros-perception/laser_geometry)
 <!--END_SECTION:activity-->
 
 ---
