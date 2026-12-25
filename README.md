@@ -148,26 +148,26 @@ Other              16 hrs 38 mins  ⣿⣿⣿⣿⣄⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀
 <!--START_SECTION:waka-->
 ![Code Time](http://img.shields.io/badge/Code%20Time-83%20hrs%2027%20mins-blue?style=flat)
 
-![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-19.31%20million%20lines%20of%20code-blue?style=flat)
+![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-19.30%20million%20lines%20of%20code-blue?style=flat)
 
 **I'm an Early 🐤** 
 
 ```text
-🌞 Morning                518 commits         ███░░░░░░░░░░░░░░░░░░░░░░   11.12 % 
-🌆 Daytime                2222 commits        ████████████░░░░░░░░░░░░░   47.68 % 
-🌃 Evening                1721 commits        █████████░░░░░░░░░░░░░░░░   36.93 % 
-🌙 Night                  199 commits         █░░░░░░░░░░░░░░░░░░░░░░░░   04.27 % 
+🌞 Morning                518 commits         ███░░░░░░░░░░░░░░░░░░░░░░   11.09 % 
+🌆 Daytime                2228 commits        ████████████░░░░░░░░░░░░░   47.70 % 
+🌃 Evening                1726 commits        █████████░░░░░░░░░░░░░░░░   36.95 % 
+🌙 Night                  199 commits         █░░░░░░░░░░░░░░░░░░░░░░░░   04.26 % 
 ```
 📅 **I'm Most Productive on Thursday** 
 
 ```text
-Monday                   357 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   07.66 % 
-Tuesday                  252 commits         █░░░░░░░░░░░░░░░░░░░░░░░░   05.41 % 
-Wednesday                551 commits         ███░░░░░░░░░░░░░░░░░░░░░░   11.82 % 
-Thursday                 1708 commits        █████████░░░░░░░░░░░░░░░░   36.65 % 
-Friday                   366 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   07.85 % 
-Saturday                 831 commits         ████░░░░░░░░░░░░░░░░░░░░░   17.83 % 
-Sunday                   595 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.77 % 
+Monday                   357 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   07.64 % 
+Tuesday                  252 commits         █░░░░░░░░░░░░░░░░░░░░░░░░   05.39 % 
+Wednesday                550 commits         ███░░░░░░░░░░░░░░░░░░░░░░   11.77 % 
+Thursday                 1709 commits        █████████░░░░░░░░░░░░░░░░   36.59 % 
+Friday                   369 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   07.90 % 
+Saturday                 835 commits         ████░░░░░░░░░░░░░░░░░░░░░   17.88 % 
+Sunday                   599 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.82 % 
 ```
 
 
@@ -177,25 +177,25 @@ Sunday                   595 commits         ███░░░░░░░░�
 🕑︎ Time Zone: Asia/Kolkata
 
 💬 Programming Languages: 
-Python                   5 hrs 51 mins       ███████████████████░░░░░░   74.98 % 
-Other                    1 hr 38 mins        █████░░░░░░░░░░░░░░░░░░░░   21.08 % 
-Markdown                 11 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.40 % 
+Python                   5 hrs 51 mins       ███████████████████░░░░░░   75.10 % 
+Other                    1 hr 38 mins        █████░░░░░░░░░░░░░░░░░░░░   21.11 % 
+Markdown                 10 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.25 % 
 PowerShell               7 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.54 % 
 
 🔥 Editors: 
-Codex Vscode             6 hrs 34 mins       █████████████████████░░░░   84.14 % 
-Antigravity IDE          56 mins             ███░░░░░░░░░░░░░░░░░░░░░░   12.05 % 
-Antigravity Desktop      17 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.81 % 
+Codex Vscode             6 hrs 33 mins       █████████████████████░░░░   84.12 % 
+Antigravity IDE          56 mins             ███░░░░░░░░░░░░░░░░░░░░░░   12.07 % 
+Antigravity Desktop      17 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.82 % 
 
 🐱‍💻 Projects: 
-Minecraft                4 hrs 47 mins       ███████████████░░░░░░░░░░   61.42 % 
-protection               1 hr 35 mins        █████░░░░░░░░░░░░░░░░░░░░   20.41 % 
-internship               1 hr 12 mins        ████░░░░░░░░░░░░░░░░░░░░░   15.51 % 
-daily-brief              4 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.01 % 
+Minecraft                4 hrs 47 mins       ███████████████░░░░░░░░░░   61.51 % 
+protection               1 hr 35 mins        █████░░░░░░░░░░░░░░░░░░░░   20.45 % 
+internship               1 hr 12 mins        ████░░░░░░░░░░░░░░░░░░░░░   15.53 % 
+daily-brief              4 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.02 % 
 weekly-review            2 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.64 % 
 
 💻 Operating System: 
-Windows                  7 hrs 48 mins       █████████████████████████   100.00 % 
+Windows                  7 hrs 47 mins       █████████████████████████   100.00 % 
 ```
 
 **I Mostly Code in C++** 
@@ -211,7 +211,7 @@ CMake                    1 repo              ░░░░░░░░░░░�
 
 
 
- Last Updated on 24/12/2026 15:20:35 UTC
+ Last Updated on 25/12/2026 00:12:11 UTC
 <!--END_SECTION:waka-->
 
 ### 📦 Live Repository Footprint
