@@ -122,7 +122,7 @@ I am an engineering student passionate about **IoT**, **Mechatronics**, **Roboti
 **:zap: Recent Activity:**
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#122](https://github.com/ros-perception/laser_geometry/pull/122) in [ros-perception/laser_geometry](https://github.com/ros-perception/laser_geometry)
+1. 🗣 Commented on [#6604](https://github.com/eProsima/Fast-DDS/pull/6604#issuecomment-8061849771) in [eProsima/Fast-DDS](https://github.com/eProsima/Fast-DDS)
 <!--END_SECTION:activity-->
 
 ---
