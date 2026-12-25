@@ -134,7 +134,7 @@ I am an engineering student passionate about **IoT**, **Mechatronics**, **Roboti
 <!--START_SECTION:waka-simple-->
 
 ```text
-From: 02 June 2026 - To: 23 December 2026
+From: 02 June 2026 - To: 24 December 2026
 
 Total Time: 100 hrs 6 mins
 
