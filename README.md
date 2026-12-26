@@ -154,20 +154,20 @@ Other              16 hrs 38 mins  ⣿⣿⣿⣿⣄⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀
 
 ```text
 🌞 Morning                520 commits         ███░░░░░░░░░░░░░░░░░░░░░░   10.85 % 
-🌆 Daytime                2298 commits        ████████████░░░░░░░░░░░░░   47.96 % 
-🌃 Evening                1772 commits        █████████░░░░░░░░░░░░░░░░   36.99 % 
-🌙 Night                  201 commits         █░░░░░░░░░░░░░░░░░░░░░░░░   04.20 % 
+🌆 Daytime                2298 commits        ████████████░░░░░░░░░░░░░   47.94 % 
+🌃 Evening                1774 commits        █████████░░░░░░░░░░░░░░░░   37.01 % 
+🌙 Night                  201 commits         █░░░░░░░░░░░░░░░░░░░░░░░░   04.19 % 
 ```
 📅 **I'm Most Productive on Thursday** 
 
 ```text
 Monday                   360 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   07.51 % 
 Tuesday                  252 commits         █░░░░░░░░░░░░░░░░░░░░░░░░   05.26 % 
-Wednesday                572 commits         ███░░░░░░░░░░░░░░░░░░░░░░   11.94 % 
-Thursday                 1747 commits        █████████░░░░░░░░░░░░░░░░   36.46 % 
-Friday                   412 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   08.60 % 
-Saturday                 843 commits         ████░░░░░░░░░░░░░░░░░░░░░   17.60 % 
-Sunday                   605 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.63 % 
+Wednesday                572 commits         ███░░░░░░░░░░░░░░░░░░░░░░   11.93 % 
+Thursday                 1747 commits        █████████░░░░░░░░░░░░░░░░   36.45 % 
+Friday                   413 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   08.62 % 
+Saturday                 844 commits         ████░░░░░░░░░░░░░░░░░░░░░   17.61 % 
+Sunday                   605 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.62 % 
 ```
 
 
@@ -177,25 +177,25 @@ Sunday                   605 commits         ███░░░░░░░░�
 🕑︎ Time Zone: Asia/Kolkata
 
 💬 Programming Languages: 
-Python                   5 hrs 51 mins       ███████████████████░░░░░░   75.62 % 
-Other                    1 hr 38 mins        █████░░░░░░░░░░░░░░░░░░░░   21.26 % 
-Markdown                 7 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.56 % 
-PowerShell               7 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.55 % 
+Python                   2 hrs 16 mins       ██████████████░░░░░░░░░░░   55.12 % 
+Other                    1 hr 37 mins        ██████████░░░░░░░░░░░░░░░   39.37 % 
+PowerShell               7 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   02.91 % 
+Markdown                 6 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   02.60 % 
 
 🔥 Editors: 
-Codex Vscode             6 hrs 30 mins       █████████████████████░░░░   84.00 % 
-Antigravity IDE          56 mins             ███░░░░░░░░░░░░░░░░░░░░░░   12.15 % 
-Antigravity Desktop      17 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.84 % 
+Codex Vscode             2 hrs 52 mins       █████████████████░░░░░░░░   69.93 % 
+Antigravity IDE          56 mins             ██████░░░░░░░░░░░░░░░░░░░   22.84 % 
+Antigravity Desktop      17 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.23 % 
 
 🐱‍💻 Projects: 
-Minecraft                4 hrs 47 mins       ███████████████░░░░░░░░░░   61.95 % 
-protection               1 hr 35 mins        █████░░░░░░░░░░░░░░░░░░░░   20.59 % 
-internship               1 hr 12 mins        ████░░░░░░░░░░░░░░░░░░░░░   15.64 % 
-daily-brief              4 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.96 % 
-Unknown Project          1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.35 % 
+protection               1 hr 35 mins        ██████████░░░░░░░░░░░░░░░   38.70 % 
+internship               1 hr 12 mins        ███████░░░░░░░░░░░░░░░░░░   29.40 % 
+Minecraft                1 hr 11 mins        ███████░░░░░░░░░░░░░░░░░░   29.07 % 
+daily-brief              4 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.81 % 
+Unknown Project          1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.67 % 
 
 💻 Operating System: 
-Windows                  7 hrs 44 mins       █████████████████████████   100.00 % 
+Windows                  4 hrs 7 mins        █████████████████████████   100.00 % 
 ```
 
 **I Mostly Code in C++** 
@@ -211,7 +211,7 @@ CMake                    1 repo              ░░░░░░░░░░░�
 
 
 
- Last Updated on 26/12/2026 14:40:28 UTC
+ Last Updated on 26/12/2026 23:20:34 UTC
 <!--END_SECTION:waka-->
 
 ### 📦 Live Repository Footprint
