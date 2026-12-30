@@ -122,7 +122,7 @@ I am an engineering student passionate about **IoT**, **Mechatronics**, **Roboti
 **:zap: Recent Activity:**
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#69](https://github.com/ros2/teleop_twist_joy/pull/69) in [ros2/teleop_twist_joy](https://github.com/ros2/teleop_twist_joy)
+1. 🎉 Merged PR [#865](https://github.com/gazebosim/gz-math/pull/865) in [gazebosim/gz-math](https://github.com/gazebosim/gz-math)
 <!--END_SECTION:activity-->
 
 ---
